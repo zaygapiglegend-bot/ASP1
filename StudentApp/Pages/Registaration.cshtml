@@ -1,0 +1,15 @@
+@page
+@model RegisterModel
+<h1>Registeration Form</h1>
+<form method="post">
+<div class="mt-3 card mb-3 p-3">
+<input type="text" placeholder="Enter Name" class="form-control mb-3"
+asp-for="name" />
+<input type="text" placeholder="Enter email" class="form-control mb-3"
+asp-for="email"/>
+<input type="text" placeholder="Enter department" class="form-control mb-3" asp-for="department"/>
+<input type="text" placeholder="Enter Age" class="form-control mb-3" asp-for="Age"/>
+
+<button type="submit" class="btn btn-primary w-100">Registaration</button>
+</div>
+</form>
